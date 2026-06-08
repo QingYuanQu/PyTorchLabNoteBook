@@ -66,17 +66,6 @@
 
 ---
 
-### 🧠 LLM 专题
-
-位于 `llm/` 目录：
-- 激活函数可视化
-- 优化器动量法
-- Transformer 位置编码（RoPE、Sinusoidal）
-- Tokenizers 库入门
-- MiniMind 模型实现
-
----
-
 ## 🚀 快速开始
 
 ### 环境要求
